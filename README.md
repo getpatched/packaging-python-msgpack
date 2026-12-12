@@ -2,6 +2,8 @@
 
 This repository describes target-specific Debian backports for the `python-msgpack` source package. It does not fork or copy the upstream project. The build fetches Debian's pinned source archives, retains Debian packaging, applies the patch listed for that target, and builds the distribution's `python3-msgpack` binary.
 
+[Package CI](.github/workflows/package-ci.yml) runs on pushes to `main`, `getpatched/debian-bookworm`, and `getpatched/debian-trixie` and builds the targets pinned at the pushed branch tip. These checks use a temporary signed APT repository.
+
 ## Security patch
 
 | CVE | Patch | Affected behavior | Status |
